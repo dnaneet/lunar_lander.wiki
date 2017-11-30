@@ -1,6 +1,6 @@
 ## Welcome to the lunar_lander wiki!
 
-This repository is dedicated to re-creating the popular game "Lunar Lander" from the late '60s.  
+This [repository](https://github.com/dnaneet/lunar_lander) is dedicated to re-creating the popular game "Lunar Lander" from the late '60s.  
 
 ### lander01.m
 This is an GNU Octave program (version 1.0) that runs the game "Lunar Lander".  It is completely text based.  Your spacecraft is provided a randomly generated initial position and a randomly generated initial velocity.  It is free-falling towards the moon (g=1.63 m/sq.s).  It is your mission to provide fuel and burn rate to control provide thrust that would ensure that your spacecraft does not catastrophically burrow into the surface of the Moon, but lands such as a feather would.
